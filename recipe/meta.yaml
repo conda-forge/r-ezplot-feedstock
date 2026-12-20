@@ -3,7 +3,7 @@
 
 package:
   name: r-ezplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0cb6f371891f7ff4d2223e3b5ced2e7b6e5accafb1848f04ce4e2b6b84143392
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
